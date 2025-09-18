@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Legos Rule</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="logo"></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap contact-page">
+    <h1>Contact</h1>
+    <p>If you'd like to share a build or ask a question, use the form below.</p>
+
+    <form class="contact-form" onsubmit="alert('This site is static — open an email to share images.'); return false;">
+      <label>Name <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Message <textarea name="message" rows="6" required></textarea></label>
+      <p><button type="submit" class="btn">Send</button></p>
+    </form>
+
+    <p class="back"><a href="index.html">Back to home</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; Legos Rule</p>
+    </div>
+  </footer>
+</body>
+</html>
