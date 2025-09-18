@@ -1,7 +1,70 @@
 header
 {
-    background-color: rgb(0, 0, 0);
+    background-color: #f00;
+    color: white;
+    text-align: left;
+    height: 100px;
+    width: 800px;
+}
+nav
+{
+    height: 80px;
+    width: 450px;
+    float: right;
+    margin-top: 10px;
+    text-align: right;
+
+}
+
+header img {
+    float: left;
+    height: 80px;
+    margin: 8px 12px;
+}
+
+header::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+nav img
+{
+    height: 60px;
+    margin: 0px 0px;
+}
+
+aside
+{
+    background-color: #00f;
+    height: 300px;
+    width: 126px;
+    float: left;
+}
+
+article
+{
+    background-color: #ff0;
+    width: 654px;
+    height: 300px;
+    overflow: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+    
+}
+
+section
+{
+    width: 800px;
+    overflow: auto;
+    
+}
+footer
+{
+    background-color: #0f0;
     color: white;
     text-align: center;
-    padding: 5px;
+    height: 30px;
+    width: 800px;
+    clear: both;
 }
